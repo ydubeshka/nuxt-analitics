@@ -1,6 +1,9 @@
 {
   // https://nuxt.com/docs/guide/concepts/typescript
-  "files": [],
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "files": ["drizzle.config.ts", "nuxt.config.ts", "eslint.config.mjs"],
   "references": [
     {
       "path": "./.nuxt/tsconfig.app.json"
